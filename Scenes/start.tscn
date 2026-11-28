@@ -1,3 +1,11 @@
 [gd_scene format=3 uid="uid://dydcv6iday7r4"]
 
+[ext_resource type="AudioStream" uid="uid://bv4gbly2ao08s" path="res://Assets/Audio/cafemain.wav" id="1_3bxa3"]
+
 [node name="Node2D" type="Node2D" unique_id=544702905]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2009271644]
+process_mode = 3
+stream = ExtResource("1_3bxa3")
+autoplay = true
+bus = &"Music"

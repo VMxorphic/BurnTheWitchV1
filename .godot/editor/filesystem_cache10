@@ -1,5 +1,5 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1795793261
+::res://::1795892978
 default_bus_layout.tres::AudioBusLayout::3513081651350032911::1791942564::0::1::::<><><>0<>0<><>::
 export_presets.cfg::TextFile::-1::1795623630::0::1::::<><><>0<>0<><>::
 icon.svg::CompressedTexture2D::7854880291307680439::1791942564::1794012218::1::::<><><>0<>0<>66e1f2e2bf6106fd065c1cb7e25023c6<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
@@ -333,7 +333,7 @@ event_character.gd::GDScript::4772292345823500926::1791942564::0::1::::DialogicC
 icon.svg::CompressedTexture2D::1187685797109235607::1791942564::1795018972::1::::<><><>0<>0<>d2161b22f11f9c0a177be9827401c28a<>res://.godot/imported/icon.svg-4f340f6efbb83004dbd5c761dd1dc448.ctex::
 icon_position.png::CompressedTexture2D::420382496817966809::1791942564::1795018972::1::::<><><>0<>0<>cfc5bf122752353ba996f0a7afeeebf5<>res://.godot/imported/icon_position.png-221b7c348ec45b22fd4df49fdb92a7aa.ctex::
 index.gd::GDScript::2075963725075832992::1791942564::0::1::::<>DialogicIndexer<><>0<>1<><>::
-node_portrait_container.gd::GDScript::8946131689167411849::1791942564::0::1::::DialogicNode_PortraitContainer<>Control<>res://addons/dialogic/Modules/Character/node_portrait_container_icon.svg<>0<>1<><>::
+node_portrait_container.gd::GDScript::8946131689167411849::1791942564::0::1::::DialogicNode_PortraitContainer<>Control<><>0<>1<><>::
 portrait_position.svg::CompressedTexture2D::3357497812767945100::1791942564::1795018972::1::::<><><>0<>0<>57369769c3cec2053b77048073cc24dd<>res://.godot/imported/portrait_position.svg-f025767e40032b9ebdeab1f9e882467a.ctex::
 preview_character.tres::Resource/DialogicCharacter::8864788605870491990::1791942564::0::1::::<><>uid://bbea0efx0ybu7<>0<>0<><>::uid://don4ds5f38byo::::res://addons/dialogic/Resources/character.gd
 settings_portraits.gd::GDScript::6752804783309176286::1791942564::0::1::::<>DialogicSettingsPage<><>0<>1<><>::
@@ -444,10 +444,10 @@ preview.png::CompressedTexture2D::321674422739940262::1791942564::1795018966::1:
 speaker-textbox-icon.svg::CompressedTexture2D::6572615020867580224::1791942564::1795018966::1::::<><><>0<>0<>ea39c0b849c7e83603feb1423c94bc29<>res://.godot/imported/speaker-textbox-icon.svg-e67964032c31cfdc4bf5a376d48a985e.ctex::
 speaker_portrait_textbox_layer.gd::GDScript::3158226406090215546::1791942564::0::1::::<>DialogicLayoutLayer<><>0<>1<><>::
 textbox_with_speaker_portrait.tscn::PackedScene::4136285383422450981::1791942564::0::1::::<><><>0<>0<><>::uid://d0ptqnbudhkyj::::res://addons/dialogic/Modules/Character/node_portrait_container.gd<>uid://bk84r61kckpxa::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_SpeakerPortraitTextbox/speaker_portrait_textbox_layer.gd<>uid://bak74s0kcr0ao::::res://addons/dialogic/Modules/Text/node_name_label.gd<>uid://drhfq6rmdeuri::::res://addons/dialogic/Modules/Text/node_dialog_text.gd<>uid://diexbgvrksk2k::::res://addons/dialogic/Resources/flex_vector.gd<>uid://dpv2dfiv5dhmr::::res://addons/dialogic/Modules/Text/node_type_sound.gd
-::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Textbubble/::1795708017
+::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Textbubble/::1795793308
 part_config.cfg::TextFile::-1::1791942564::0::1::::<><><>0<>0<><>::
 preview.png::CompressedTexture2D::8777336227519079203::1791942564::1795018966::1::::<><><>0<>0<>821095fbdfa4bc3012bd773df63658cd<>res://.godot/imported/preview.png-136e526350ab989f1e1d2ba13d756aaa.ctex::
-speech_bubble.gdshader::Shader::6092876677169649742::1795708017::0::1::::<><><>0<>0<><>::
+speech_bubble.gdshader::Shader::6092876677169649742::1795793308::0::1::::<><><>0<>0<><>::
 text_bubble.gd::GDScript::3246012511594670952::1791942564::0::1::::<>Control<><>0<>0<><>::
 text_bubble.gdshader::Shader::4108745790483627497::1791942564::0::1::::<><><>0<>0<><>::
 text_bubble.tscn::PackedScene::7980779173428697354::1791942564::0::1::::<><><>0<>0<><>::uid://bminl7x3r40vc::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Textbubble/text_bubble.gd<>uid://byskpb7ypvuab::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Textbubble/text_bubble.gdshader<>uid://drhfq6rmdeuri::::res://addons/dialogic/Modules/Text/node_dialog_text.gd<>uid://dpv2dfiv5dhmr::::res://addons/dialogic/Modules/Text/node_type_sound.gd<>uid://bak74s0kcr0ao::::res://addons/dialogic/Modules/Text/node_name_label.gd
@@ -582,12 +582,12 @@ event_text.gd::GDScript::7199229198122971661::1791942564::0::1::::DialogicTextEv
 icon.svg::CompressedTexture2D::9151163472776694991::1791942564::1795018970::1::::<><><>0<>0<>0fe1b3b3cf3733ead1d66ddc5726114c<>res://.godot/imported/icon.svg-e2501ddcdef01c7f2c3538940f5abfc1.ctex::
 index.gd::GDScript::3735692247776249690::1791942564::0::1::::<>DialogicIndexer<><>0<>1<><>::
 manual_advance.gd::GDScript::7278833021501408885::1791942564::0::1::::DialogicManualAdvance<>RefCounted<><>0<>0<><>::
-node_dialog_text.gd::GDScript::8367256849905527338::1791942564::0::1::::DialogicNode_DialogText<>RichTextLabel<>res://addons/dialogic/Modules/Text/node_dialog_text_icon.svg<>0<>1<><>::
+node_dialog_text.gd::GDScript::8367256849905527338::1791942564::0::1::::DialogicNode_DialogText<>RichTextLabel<><>0<>1<><>::
 node_dialog_text_icon.svg::CompressedTexture2D::4044689466443943908::1791942564::1795018970::1::::<><><>0<>0<>0854d1eb256c2d7e9186a18e71c67bd8<>res://.godot/imported/node_dialog_text_icon.svg-3cf845e99d76137d8156865c09f39e3e.ctex::
 node_input.gd::GDScript::6135746528022206122::1791942564::0::1::::DialogicNode_Input<>Control<><>0<>0<><>::
-node_name_label.gd::GDScript::2409060177523604634::1791942564::0::1::::DialogicNode_NameLabel<>Label<>res://addons/dialogic/Modules/Text/node_name_label_icon.svg<>0<>0<><>::
+node_name_label.gd::GDScript::2409060177523604634::1791942564::0::1::::DialogicNode_NameLabel<>Label<><>0<>0<><>::
 node_name_label_icon.svg::CompressedTexture2D::753910208124862534::1791942564::1795018970::1::::<><><>0<>0<>a4c8bf4be7c45d309f0f460f60daff16<>res://.godot/imported/node_name_label_icon.svg-d482939b74b41ec2da6edc97e41c8bf8.ctex::
-node_next_indicator.gd::GDScript::8643102605516753138::1791942564::0::1::::DialogicNode_NextIndicator<>Control<>res://addons/dialogic/Modules/Text/node_next_indicator_icon.svg<>0<>0<><>::
+node_next_indicator.gd::GDScript::8643102605516753138::1791942564::0::1::::DialogicNode_NextIndicator<>Control<><>0<>0<><>::
 node_next_indicator_icon.svg::CompressedTexture2D::302873534409359568::1791942564::1795018970::1::::<><><>0<>0<>b19c8f494620393de69e28f29117e8d0<>res://.godot/imported/node_next_indicator_icon.svg-06167a3b3e290941c1c34386ebd60af8.ctex::
 node_type_sound.gd::GDScript::8257091630640999901::1791942564::0::1::::DialogicNode_TypeSounds<>AudioStreamPlayer<><>0<>1<><>::
 settings_text.gd::GDScript::5031029662621467051::1791942564::0::1::::<>DialogicSettingsPage<><>0<>1<><>::
@@ -630,7 +630,7 @@ event_wait_input.gd::GDScript::2473881298755643258::1791942564::0::1::::Dialogic
 icon.svg::CompressedTexture2D::2766149336681406939::1791942564::1795018970::1::::<><><>0<>0<>35002bf1f4e75410313770867b7720c7<>res://.godot/imported/icon.svg-cb8e50b081a310c64183b12c6d12fcf2.ctex::
 index.gd::GDScript::971839668851566764::1791942564::0::1::::<>DialogicIndexer<><>0<>1<><>::
 ::res://addons/dialogic/Resources/::1791942564
-character.gd::GDScript::8170509915016804394::1791942564::0::1::::DialogicCharacter<>Resource<>uid://bbea0efx0ybu7<>0<>1<><>::
+character.gd::GDScript::8170509915016804394::1791942564::0::1::::DialogicCharacter<>Resource<><>0<>1<><>::
 CharacterResourceLoader.gd::GDScript::3230683283296700613::1791942564::0::1::::DialogicCharacterFormatLoader<>ResourceFormatLoader<><>0<>1<><>::
 CharacterResourceSaver.gd::GDScript::11330996335859447::1791942564::0::1::::DialogicCharacterFormatSaver<>ResourceFormatSaver<><>0<>1<><>::
 dialogic_identifiable_resource.gd::GDScript::7504157656011423462::1791942564::0::1::::<>Resource<><>0<>1<><>::
@@ -640,7 +640,7 @@ dialogic_style.gd::GDScript::8686860375682204498::1791942564::0::1::::DialogicSt
 dialogic_style_layer.gd::GDScript::3944887282532454131::1791942564::0::1::::DialogicStyleLayer<>Resource<><>0<>1<><>::
 event.gd::GDScript::8763588563558386910::1791942564::0::1::::DialogicEvent<>Resource<><>0<>1<><>::
 flex_vector.gd::GDScript::7730428936194814040::1791942564::0::1::::DialogicFlexVector<>Resource<><>0<>1<><>::
-timeline.gd::GDScript::5667425671830628919::1791942564::0::1::::DialogicTimeline<>Resource<>uid://j7ym07anlusi<>0<>1<><>::
+timeline.gd::GDScript::5667425671830628919::1791942564::0::1::::DialogicTimeline<>Resource<><>0<>1<><>::
 TimelineResourceLoader.gd::GDScript::1953327801557244659::1791942564::0::1::::DialogicTimelineFormatLoader<>ResourceFormatLoader<><>0<>1<><>::
 TimelineResourceSaver.gd::GDScript::6005903703142383367::1791942564::0::1::::DialogicTimelineFormatSaver<>ResourceFormatSaver<><>0<>1<><>::
 ::res://addons/godot_super-wakatime/::1791942564
@@ -658,7 +658,8 @@ Fire2.png::CompressedTexture2D::83923955731418656::1795535013::1795018970::1::::
 Fire3.png::CompressedTexture2D::1756928161547397746::1795535013::1795018970::1::::<><><>0<>0<>a1ece78541312b2a4acba4e9a01299d2<>res://.godot/imported/Fire3.png-00b002b1528010327ee777c996690631.ctex::
 Fire4.png::CompressedTexture2D::5990812809291666208::1795535013::1795018970::1::::<><><>0<>0<>d316ae4d83593e6386e4a63370055943<>res://.godot/imported/Fire4.png-0c94f354c6fba8d742dea8f7f2065438.ctex::
 Fire5.png::CompressedTexture2D::5410036877287264935::1795535013::1795018970::1::::<><><>0<>0<>bd48b22847f96b5d1b42b69d9ae802df<>res://.godot/imported/Fire5.png-0e5debd46a981903a7c71a0b252088bd.ctex::
-::res://Assets/Audio/::1791942564
+::res://Assets/Audio/::1795893036
+cafemain.wav::AudioStreamWAV::3920620058769512616::1795893036::1795893037::1::::<><><>0<>0<>5702907334b46c7760cd48c6edf9fc43<>res://.godot/imported/cafemain.wav-eb037fe2f291493a9145c1630f0f6985.sample::
 popupfoodsound.mp3::AudioStreamMP3::8006268277133889116::1791942564::1791942564::1::::<><><>0<>0<>355403daf86a69ac6097ca31a8d06493<>res://.godot/imported/popupfoodsound.mp3-b46cd5dcf49abebfd83cf57f2f953440.mp3str::
 TempMusic_1.wav::AudioStreamWAV::7412916714339067173::1791942564::1791942564::1::::<><><>0<>0<>2faa0fbf71be20f5888a1aa3f9af9c23<>res://.godot/imported/TempMusic_1.wav-fe6f266e69e0c00555f479f3ad577e2e.sample::
 ::res://Assets/Cookware/::1795103396
@@ -764,10 +765,10 @@ MagicOrb.png::CompressedTexture2D::6022076689807032812::1792419956::1795018969::
 Receipt.png::CompressedTexture2D::5493951716700759640::1792419956::1795018972::1::::<><><>0<>0<>417e6b1c9fb860aa8514d1fbf253898b<>res://.godot/imported/Receipt.png-2eb987bad83e9639ad13fb9a95405f13.ctex::
 Timer.png::CompressedTexture2D::2200144102864079287::1792419956::1795018971::1::::<><><>0<>0<>a88b8c12d48a3961b182813bc1c7d8c3<>res://.godot/imported/Timer.png-1a1184496a4527797d7fe9e0ee670181.ctex::
 ::res://Dialogic/::1792450450
-::res://Dialogic/Characters/::1795710148
-character_test.dch::Resource/DialogicCharacter::8264669879215866946::1795710148::0::1::::<><><>0<>0<><>::res://Assets/Customers/Grey/grey_angry.png<>res://Assets/Customers/Grey/grey_frustrated.png<>res://Assets/Customers/Grey/grey_happy.png<>res://Assets/Customers/Grey/grey_neutral.png
-::res://Dialogic/Styles/::1795707988
-text_bubble_style.tres::Resource/DialogicStyle::6707818863201233295::1795707988::0::1::::<><><>0<>0<><>::uid://syki6k0e6aac::::res://addons/dialogic/Modules/DefaultLayoutParts/Base_TextBubble/text_bubble_base.tscn<>uid://bwg6yncmh2cml::::res://addons/dialogic/Resources/dialogic_style_layer.gd<>uid://dv08k6ljua6fm::::res://addons/dialogic/Resources/dialogic_style.gd<>uid://cn674foxwedqu::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Input/full_advance_input_layer.tscn<>uid://bijj630sd3lsw::::res://Dialogic/TextbubbleLayer/custom_textbubble_layer.tscn
+::res://Dialogic/Characters/::1795794974
+character_test.dch::Resource/DialogicCharacter::8264669879215866946::1795794974::0::1::::<><>uid://bbea0efx0ybu7<>0<>0<><>::res://Assets/Customers/Grey/grey_angry.png<>res://Assets/Customers/Grey/grey_frustrated.png<>res://Assets/Customers/Grey/grey_happy.png<>res://Assets/Customers/Grey/grey_neutral.png
+::res://Dialogic/Styles/::1795793308
+text_bubble_style.tres::Resource/DialogicStyle::6707818863201233295::1795793308::0::1::::<><><>0<>0<><>::uid://syki6k0e6aac::::res://addons/dialogic/Modules/DefaultLayoutParts/Base_TextBubble/text_bubble_base.tscn<>uid://bwg6yncmh2cml::::res://addons/dialogic/Resources/dialogic_style_layer.gd<>uid://dv08k6ljua6fm::::res://addons/dialogic/Resources/dialogic_style.gd<>uid://cn674foxwedqu::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Input/full_advance_input_layer.tscn<>uid://bijj630sd3lsw::::res://Dialogic/TextbubbleLayer/custom_textbubble_layer.tscn
 ::res://Dialogic/TextbubbleLayer/::1792450450
 custom_textbubble_layer.tscn::PackedScene::2967114155226722998::1792450450::0::1::::<><><>0<>0<><>::uid://dcae6nsh8fgtp::::res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Textbubble/text_bubble_layer.gd
 text_bubble_layer.gd::GDScript::5543698787146404309::1792450450::0::1::::<>DialogicLayoutLayer<><>0<>1<><>::
@@ -796,9 +797,9 @@ opossum_wrong.dtl::Resource/DialogicTimeline::6549070895314464377::1795621392::0
 FrontCounter.png::CompressedTexture2D::5138469800822800331::1795535013::1795535017::1::::<><><>0<>0<>f2df23d509314b8c44fd2b79c819991e<>res://.godot/imported/FrontCounter.png-3997a0ef522755882a9b5c56921a3a1c.ctex::
 Kitchen.png::CompressedTexture2D::6916535516116854138::1795535013::1795535017::1::::<><><>0<>0<>0d19f8b1a84f458f22cdda61170c12c3<>res://.godot/imported/Kitchen.png-616c3378cc521589222933df5966fd8a.ctex::
 MenuRecipes.png::CompressedTexture2D::1483986018091028174::1795535013::1795535017::1::::<><><>0<>0<>23d17b615bb2f6bd9f3335c99fea1bad<>res://.godot/imported/MenuRecipes.png-dd691a6c117c47dc6676a648d4157ec2.ctex::
-::res://Scenes/::1795708016
+::res://Scenes/::1795794480
 Day_passed.tscn::PackedScene::7464505222330004266::1795016846::0::1::::<><><>0<>0<><>::
-front_counter.tscn::PackedScene::6037079927126692267::1795708016::0::1::::<><><>0<>0<><>::uid://b0w3gadjmty3v::::res://Scripts/UIs/front_counter.gd<>uid://4vatm80bjml::::res://Assets/Scenes/Front counter/cashRegister.png<>uid://d4avbqooudcd2::::res://Assets/Scenes/Front counter/frontcounter_foreground.png<>uid://41bcqtsb28kt::::res://Scenes/UIs/pause_menu.tscn<>uid://bgaos2p6mvja5::::res://Assets/Scenes/Front counter/frontcounter_background.png<>uid://cx0cn502uvolg::::res://Scenes/Customers/customer_base.tscn<>uid://b6v2flnsaqj3::::res://Assets/Scenes/Front counter/foodstand.png<>uid://df3bbhcu7xa72::::res://Scenes/Cookware/trash_can.tscn
+front_counter.tscn::PackedScene::6037079927126692267::1795794480::0::1::::<><><>0<>0<><>::uid://b0w3gadjmty3v::::res://Scripts/UIs/front_counter.gd<>uid://4vatm80bjml::::res://Assets/Scenes/Front counter/cashRegister.png<>uid://d4avbqooudcd2::::res://Assets/Scenes/Front counter/frontcounter_foreground.png<>uid://41bcqtsb28kt::::res://Scenes/UIs/pause_menu.tscn<>uid://bgaos2p6mvja5::::res://Assets/Scenes/Front counter/frontcounter_background.png<>uid://cx0cn502uvolg::::res://Scenes/Customers/customer_base.tscn<>uid://b6v2flnsaqj3::::res://Assets/Scenes/Front counter/foodstand.png<>uid://df3bbhcu7xa72::::res://Scenes/Cookware/trash_can.tscn
 game.tscn::PackedScene::1838089989570131223::1795535045::0::1::::<><><>0<>0<><>::uid://bbv1dpmjgcwro::::res://Scripts/UIs/gamecode.gd<>uid://dg2fq3qfh5igv::::res://Assets/Scenes/Kitchen/kitchenbackground.png<>uid://d4avbqooudcd2::::res://Assets/Scenes/Front counter/frontcounter_foreground.png<>uid://41bcqtsb28kt::::res://Scenes/UIs/pause_menu.tscn<>uid://dwacipi1646lq::::res://Scenes/Cookware/Pot.tscn<>uid://bvmr2t23ts1q3::::res://Scenes/UIs/pop_up_recipe.tscn<>uid://cb3xlfuost5y::::res://Scenes/Cookware/apple_bowl.tscn<>uid://b4aijligcfm3c::::res://Scenes/Cookware/dogbowl.tscn<>uid://crqcrsioamlg::::res://Scenes/Cookware/strawberry_container.tscn<>uid://lnhp12hvom4y::::res://Scenes/Cookware/blueberry_container.tscn<>uid://d34awfboc723l::::res://Scenes/Cookware/shelf.tscn<>uid://bbkp0jvrw605q::::res://Scenes/Cookware/window.tscn<>uid://cl5tijr2uscnm::::res://Scenes/Foods/flour_ingredient.tscn<>uid://clupeeumdujh3::::res://Assets/UIs/Icons/BookClosed.png<>uid://b6cma1n8sqrma::::res://Scenes/UIs/day_and_night_panel.tscn<>uid://df3bbhcu7xa72::::res://Scenes/Cookware/trash_can.tscn<>uid://dx75xyf8o71ua::::res://Scenes/Cookware/fridge.tscn<>uid://dmn72o7dd8mqg::::res://Scenes/Cookware/carrot_bowl.tscn
 scene_manager.tscn::PackedScene::8750755273462622295::1792546399::0::1::::<><><>0<>0<><>::uid://bbo5snr5d0hla::::res://Scripts/UIs/scene_manager.gd
 start.tscn::PackedScene::8850148008031372415::1795019009::0::1::::<><><>0<>0<><>::
@@ -832,8 +833,8 @@ shelf.tscn::PackedScene::9184456180079464783::1794931699::0::1::::<><><>0<>0<><>
 strawberry_container.tscn::PackedScene::176448073652792460::1795051748::0::1::::<><><>0<>0<><>::uid://b81cutp1vqw0e::::res://Assets/Foods/strawberry container.png<>uid://clgtedkaebsi8::::res://Scripts/Cookware/strawberry_container.gd
 trash_can.tscn::PackedScene::7568071720875246355::1795103394::0::1::::<><><>0<>0<><>::uid://bwahtc18s8yp3::::res://Scripts/Cookware/trash_can.gd
 window.tscn::PackedScene::2478209210564944552::1795105185::0::1::::<><><>0<>0<><>::uid://cwkirq3n4pe6p::::res://Assets/Cookware/kitchenwindow.png
-::res://Scenes/Customers/::1795710145
-customer_base.tscn::PackedScene::6438940479793677756::1795710145::0::1::::<><><>0<>0<><>::uid://dnm47c0n0ge2m::::res://Scripts/Customers/charatcer_test_greeting.gd<>uid://dmvyjmohsm1qq::::res://Assets/Customers/Grey/grey_neutral.png
+::res://Scenes/Customers/::1795794254
+customer_base.tscn::PackedScene::6438940479793677756::1795794254::0::1::::<><><>0<>0<><>::uid://dnm47c0n0ge2m::::res://Scripts/Customers/charatcer_test_greeting.gd<>uid://dmvyjmohsm1qq::::res://Assets/Customers/Grey/grey_neutral.png
 kitsune.tscn::PackedScene::4975800204123286914::1794238909::0::1::::<><><>0<>0<><>::uid://dnm47c0n0ge2m::::res://Scripts/Customers/charatcer_test_greeting.gd<>uid://b2s0a30xcree2::::res://Assets/Customers/Kitsune/kitsune_neutral.png
 ::res://Scenes/Foods/::1795535013
 apple_ingredient.tscn::PackedScene::2740802745574851726::1793979325::0::1::::<><><>0<>0<><>::uid://c2pw8xik8cqay::::res://Scripts/Foods/apple_ingredient.gd<>uid://cwraoj27pejsy::::res://Assets/Foods/manyapples.png
@@ -896,8 +897,8 @@ fridge.gd::GDScript::4175589583566819598::1794932135::0::1::::<>StaticBody2D<><>
 inside_pot.gd::GDScript::3712579878536552728::1795103394::0::1::::<>Area2D<><>0<>0<><>::
 strawberry_container.gd::GDScript::5558465852990599745::1795050828::0::1::::<>StaticBody2D<><>0<>0<><>::
 trash_can.gd::GDScript::3931034339499735234::1795103394::0::1::::<>StaticBody2D<><>0<>0<><>::
-::res://Scripts/Customers/::1795710145
-charatcer_test_greeting.gd::GDScript::8098307633908746578::1795710145::0::1::::<>Node2D<><>0<>0<><>::
+::res://Scripts/Customers/::1795794481
+charatcer_test_greeting.gd::GDScript::8098307633908746578::1795794481::0::1::::<>Node2D<><>0<>0<><>::
 ::res://Scripts/Foods/::1795103394
 apple_ingredient.gd::GDScript::6700301737857735992::1791942564::0::1::::<>ingredientscode<><>0<>0<><>::
 bloody_ingredient.gd::GDScript::8545475785813147577::1792419956::0::1::::<>ingredientscode<><>0<>0<><>::

@@ -146,10 +146,6 @@ text = "Game title TBD"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1960051962]
-process_mode = 3
-autoplay = true
-
 [node name="Settings" type="Panel" parent="." unique_id=1320969655]
 visible = false
 layout_mode = 1
