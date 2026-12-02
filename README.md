@@ -20,12 +20,12 @@ In the game you can move between the front counter and the kitchen. You can serv
 ## Getting Started
 ### Dependencies
 Windows 10+
-## Installing/Playing
+## Installing/Playing 
 ### To play on web:
 - To play on website open this link: https://xorphic.itch.io/burnthewitch (Check the How To Play Section if you have any questions!)
-- ### To play local:
+### To play local:
 - To play the windows downloadable: Go to the bottom of the itch.IO page and you will find a zip downloadable called WindowsBTW press download. After you have if on you device, extract the file and open the Witch Game Application (Not the .console) (Check the How To Play Section if you have any questions! )
-## How To Play:
+## How To Play: 
 ### Kitchen:
 - The main scene that you appear is the kitchen! You can grab ingredients drag and drop them into the pot and then click the pot to cook, minimum allowed of ingredients are two (if you put less your are not going to be able to cook anything even if you click the pot), maximum amount of ingredients is 5 (put more than 5 and the pot will activate and cook everything inside).
 - When you cook something (recipe or mess) a pop up (the orb) will appear with the name of the recipe and the image (if you don't do any recipes in the cookbook "mess" will be made) Press continue to close the pop up.
@@ -40,8 +40,11 @@ Windows 10+
 ### Trash can/fridge, basket, bowls, flour bag (Kitchen and Front counter):
 - In front counter and kitchen there is a trash can that you can use if you spawned too much or don't need the ingredients/recipes. This will delete what you throw inside the trash can.
 - In the kitchen there is a fridge, bowls, baskets, and a flour bag that if you press the ingredient that you want it will spawn it. This will help you have unlimited ingredient to make the recipes. If you accidentally spawn too much then just use the trash can.
+### Press esc to activate the pause menu:
+- You can resume go to the main menu, settings or quit the game (Only in windows downloadable)
 
-<b>-Pass 10 Costumers to finish the demo-</b>
+<b>-Pass 10 Costumers to finish the demo-</b>  
+<b>-FOR BASIC HOW TO PLAY GO TO THE ITCH.IO PAGE-</b>
 
 ## Limitations:
 - Right now there is no way of saving so leaving the game means losing any progress.  
