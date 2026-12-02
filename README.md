@@ -8,8 +8,11 @@ In the game you can move between the front counter and the kitchen. You can serv
 (kitchen)  
 <img width="400" height="200" alt="image" src="ImagesRepo/Kitchen.png" />  
 
-(front counter)  
+(front counter)    
 <img width="400" height="200" alt="image" src="ImagesRepo/FrontCounter.png" />  
+
+(front counter with pop up of the recipe created)   
+<img width="400" height="200" alt="image" src="ImagesRepo/KitchenPopUp.png" /> 
 
 (Menu Recipes)  
 <img width="400" height="200" alt="image" src="ImagesRepo/MenuRecipes.png" />  
@@ -32,6 +35,8 @@ Windows 10+
 - They will not accept the food if its not what they asked (will give you a "that's not the food i want" or something similar) but if you give all the food they ask for (They can ask up to 2 recipes) they will leave (will give you a "thank you for the food" or something similar) and another costumer will pop up and you just repeat the same steps!
 ### Recipe Book:
 - To check the recipe book go to the top right on the kitchen (main scene) and click the book, there you will find recipes that you can make(if not found they will be silhouettes for the images and ??? instead of the name, after you cook the recipe correctly in the kitchen you will be able to unlock the recipe and you will see the image and name instead of the silhouette and the ???)
+- To go back to kitchen click the mini book on the right top side
+- Left side is an update for the future (to tell you the ingredients that you need to create the recipe)
 ### Trash can/fridge, basket, bowls, flour bag (Kitchen and Front counter):
 - In front counter and kitchen there is a trash can that you can use if you spawned too much or don't need the ingredients/recipes. This will delete what you throw inside the trash can.
 - In the kitchen there is a fridge, bowls, baskets, and a flour bag that if you press the ingredient that you want it will spawn it. This will help you have unlimited ingredient to make the recipes. If you accidentally spawn too much then just use the trash can.
@@ -44,7 +49,7 @@ Windows 10+
 - there is no collisions that stop the ingredient/recipes from falling of the scene, so you can throw them out of the scene.
 - If you push/throw hard any ingredient or recipes they twitch a bit but don't ruin the game, you can still grab them and use them like normal.
 - Only windows and web playable.
-- Recipe book in windows download is different but doesn't change anything just ignore the left side. Will get an update in the future on web playable. 
+
 ## License  
 This project is licensed under the MIT License. See LICENSE.md file for details  
 
