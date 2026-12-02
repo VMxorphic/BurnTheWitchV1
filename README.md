@@ -21,7 +21,7 @@ Windows 10+
 ### To play on web:
 - To play on website open this link: (Check the How To Play Section if you have any questions!)
 - ### To play local:
-
+- To play the windows downloadable: Go to the bottom of the itch.IO page and you will find a zip downlodbale called WindowsBTW press download. After you have if on you device, extract the file and open the Witch Game Application (Not the .console) (Check the How To Play Section if you have any questions! )
 ## How To Play:
 ### Kitchen:
 - The main scene that you appear is the kitchen! You can grab ingredients drag and drop them into the pot and then click the pot to cook, minimum allowed of ingredients are two (if you put less your are not going to be able to cook anything even if you click the pot), maximum amount of ingredients is 5 (put more than 5 and the pot will activate and cook everything inside).
@@ -36,13 +36,15 @@ Windows 10+
 - In front counter and kitchen there is a trash can that you can use if you spawned too much or don't need the ingredients/recipes. This will delete what you throw inside the trash can.
 - In the kitchen there is a fridge, bowls, baskets, and a flour bag that if you press the ingredient that you want it will spawn it. This will help you have unlimited ingredient to make the recipes. If you accidentally spawn too much then just use the trash can.
 
+<b>-Pass 10 Costumers to finish the demo-</b>
+
 ## Limitations:
 - Right now there is no way of saving so leaving the game means losing any progress.  
 - Images that use Godot icon have no Asset assign to them yet (Like some recipes in the recipe book).
 - there is no collisions that stop the ingredient/recipes from falling of the scene, so you can throw them out of the scene.
 - If you push/throw hard any ingredient or recipes they twitch a bit but don't ruin the game, you can still grab them and use them like normal.
 - Only windows and web playable.
-- Recipe book in windows download is different but doesn't change anything. Will get an update in the future.
+- Recipe book in windows download is different but doesn't change anything just ignore the left side. Will get an update in the future on web playable. 
 ## License  
 This project is licensed under the MIT License. See LICENSE.md file for details  
 
