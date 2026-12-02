@@ -1,6 +1,7 @@
+Label
+TextureRect
 ProgressBar
 Button
-Label
 CollisionShape2D
 Sprite2D
 MarginContainer
@@ -11,5 +12,3 @@ Area2D
 CollisionPolygon2D
 TextureButton
 GridContainer
-Panel
-CanvasLayer

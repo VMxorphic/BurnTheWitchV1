@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://b2ji1se2gyo15" path="res://Scripts/UIs/pop_up_recipe.gd" id="1_56p3v"]
 [ext_resource type="Texture2D" uid="uid://dj57y3116o2mt" path="res://icon.svg" id="1_64ssj"]
 [ext_resource type="Texture2D" uid="uid://bkoba6etwrln4" path="res://Assets/UIs/Icons/MagicOrb.png" id="2_p3cja"]
+[ext_resource type="Theme" uid="uid://dih6fwil5kyxc" path="res://Assets/Themes/recipes_menu_font.tres" id="4_nc2hg"]
 
 [node name="PopUpRecipe" type="Control" unique_id=1394396815]
 layout_mode = 3
@@ -18,42 +19,44 @@ script = ExtResource("1_56p3v")
 
 [node name="MagicOrb" type="TextureRect" parent="." unique_id=1519558001]
 layout_mode = 1
-offset_left = -231.99998
-offset_top = -211.99998
-offset_right = -103.999985
-offset_bottom = -83.999985
-scale = Vector2(3.6235628, 3.6235628)
+offset_left = -247.00002
+offset_top = -229.00002
+offset_right = -119.000015
+offset_bottom = -101.000015
+scale = Vector2(3.8836524, 3.8836524)
 texture = ExtResource("2_p3cja")
 expand_mode = 1
 
 [node name="Recipe" type="TextureRect" parent="." unique_id=24533877]
 layout_mode = 1
 offset_left = -69.0
-offset_top = -64.0
+offset_top = -76.0
 offset_right = 59.0
-offset_bottom = 64.0
+offset_bottom = 52.0
 scale = Vector2(1.0817809, 1.0817809)
 texture = ExtResource("1_64ssj")
 expand_mode = 1
 
 [node name="ContinueButton" type="Button" parent="." unique_id=1826580234]
 layout_mode = 1
-offset_left = -40.0
-offset_top = 84.0
-offset_right = 39.0
-offset_bottom = 115.0
+offset_left = -62.0
+offset_top = 83.0
+offset_right = 55.0
+offset_bottom = 114.0
+theme = ExtResource("4_nc2hg")
 text = "Continue"
 
-[node name="Label" type="Label" parent="." unique_id=1455135656]
-custom_minimum_size = Vector2(261, 23)
-custom_maximum_size = Vector2(261, 23)
-layout_mode = 1
-offset_left = -130.0
-offset_top = -92.0
-offset_right = 131.0
-offset_bottom = -69.0
+[node name="Label" type="Label" parent="." unique_id=177010093]
+custom_minimum_size = Vector2(40, 100)
+custom_maximum_size = Vector2(40, 100)
+layout_mode = 0
+offset_left = -21.0
+offset_top = -146.0
+offset_right = 19.0
+offset_bottom = -120.0
+theme = ExtResource("4_nc2hg")
+text = "???"
 horizontal_alignment = 1
-vertical_alignment = 1
 autowrap_mode = 2
 
 [connection signal="pressed" from="ContinueButton" to="." method="_on_continue_button_pressed"]

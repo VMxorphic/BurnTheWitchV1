@@ -1,5 +1,12 @@
 res://Scenes/UIs/main_menu.tscn
 res://Dialogic/Styles/text_bubble_style.tres
+<<<<<<< Updated upstream
 res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Textbubble/speech_bubble.gdshader
 res://Dialogic/Characters/character_test.dch
 res://Scenes/start.tscn
+=======
+res://Assets/Themes/recipes_menu_font.tres
+res://Scenes/UIs/pop_up_recipe.tscn
+res://Scripts/UIs/recipes_menu.gd
+res://Scenes/UIs/recipes_menu.tscn
+>>>>>>> Stashed changes
