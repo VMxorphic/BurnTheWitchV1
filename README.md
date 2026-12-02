@@ -65,7 +65,7 @@ All Dialogic, front counter scene, pop up of recipes in front counter, all recip
 - Drawing:
 none
 - Code:     
-Pot scene, inside pot code (MAIN JOB: Saving menu, pot, anger on costumers.)
+Pot scene, inside pot code (MAIN JOB: Saving menu, pot, anger on costumers, day, score, money system.)
 
 ### Xorphic:
 - Drawings:   
