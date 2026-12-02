@@ -11,7 +11,7 @@ In the game you can move between the front counter and the kitchen. You can serv
 (front counter)    
 <img width="400" height="200" alt="image" src="ImagesRepo/FrontCounter.png" />  
 
-(front counter with pop up of the recipe created)   
+(kitchen with pop up of the recipe created)   
 <img width="400" height="200" alt="image" src="ImagesRepo/KitchenPopUp.png" /> 
 
 (Menu Recipes)  
@@ -22,9 +22,9 @@ In the game you can move between the front counter and the kitchen. You can serv
 Windows 10+
 ## Installing/Playing
 ### To play on web:
-- To play on website open this link: (Check the How To Play Section if you have any questions!)
+- To play on website open this link: https://xorphic.itch.io/burnthewitch (Check the How To Play Section if you have any questions!)
 - ### To play local:
-- To play the windows downloadable: Go to the bottom of the itch.IO page and you will find a zip downlodbale called WindowsBTW press download. After you have if on you device, extract the file and open the Witch Game Application (Not the .console) (Check the How To Play Section if you have any questions! )
+- To play the windows downloadable: Go to the bottom of the itch.IO page and you will find a zip downloadable called WindowsBTW press download. After you have if on you device, extract the file and open the Witch Game Application (Not the .console) (Check the How To Play Section if you have any questions! )
 ## How To Play:
 ### Kitchen:
 - The main scene that you appear is the kitchen! You can grab ingredients drag and drop them into the pot and then click the pot to cook, minimum allowed of ingredients are two (if you put less your are not going to be able to cook anything even if you click the pot), maximum amount of ingredients is 5 (put more than 5 and the pot will activate and cook everything inside).
