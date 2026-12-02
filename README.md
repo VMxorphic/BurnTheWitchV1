@@ -62,7 +62,7 @@ Tofu ingredient ,fish ingredient, Baskets, Flour bag, bowl. Front counter and ki
 All Dialogic, front counter scene, pop up of recipes in front counter, all recipes scenes, Dialogic code, scene manager. (MAIN JOB: art, All front counter scene and Dialogic code, debugging)
 
 ### Not-Da-Ramen-Netsu:
-- Drawing:
+- Drawing:  
 none
 - Code:     
 Pot scene, inside pot code (MAIN JOB: Saving menu, pot, anger on costumers, day, score, money system.)
