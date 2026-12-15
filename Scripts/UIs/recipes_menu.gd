@@ -1,5 +1,6 @@
 extends Control
-
+@onready var recipe_name_label: Label = $RecipeNameLabel
+var food_name_recipe= "none"
 
 @onready var recipes := {
 	
@@ -59,7 +60,58 @@ func _on_food_unlocked(food_found:String) -> void:
 	if recipes.has(food_found) and images_unlocked.has(food_found):
 		recipes[food_found]["button"].texture_normal = images_unlocked[food_found]
 		recipes[food_found]["label"].text = food_found
+		
 
 func _on_texture_button_pressed() -> void:
 		SceneTransition._transition_to_scene(SceneManager.kitchen)
 		print("back to game")
+
+
+
+	
+func how_too_cook()-> void:
+	print("shw")
+	recipe_name_label.text=food_name_recipe
+
+#
+#func _on_milk_shake_blueberry_pressed() -> void:
+	#
+	#how_too_cook()
+#func _on_milk_shake_strawberry_pressed() -> void:
+	#how_too_cook()
+#func _on_milk_shake_apple_pressed() -> void:
+	#how_too_cook()
+#func _on_milk_shake_bloodshoteye_pressed() -> void:
+	#how_too_cook()
+#func _on_milk_shake_crystal_pressed() -> void:
+	#how_too_cook()
+#func _on_milk_shake_bisicuit_frappe_pressed() -> void:
+	#how_too_cook()
+#func _on_milk_shake_fish_pressed() -> void:
+	#how_too_cook()
+#func _on_milk_shake_basic_pressed() -> void:
+	#how_too_cook()
+#func _on_strawberry_cake_pressed() -> void:
+	#how_too_cook()
+#func _on_apple_cake_pressed() -> void:
+	#how_too_cook()
+#func _on_bloody_cake_pressed() -> void:
+	#how_too_cook()
+#func _on_fish_cake_pressed() -> void:
+	#how_too_cook()
+#func _on_biscuit_cake_pressed() -> void:
+	#how_too_cook()
+#func _on_crystal_cake_pressed() -> void:
+	#how_too_cook()
+#func _on_basic_cake_pressed() -> void:
+	#how_too_cook()
+#func _on_carrot_cake_pressed() -> void:
+	#how_too_cook()
+#func _on_blueberry_cake_pressed() -> void:
+	#how_too_cook()
+#func _on_bad_pudding_pressed() -> void:
+	#how_too_cook()
+#func _on_strawberry_pudding_pressed() -> void:
+	#how_too_cook()
+#func _on_blueberrypudding_pressed() -> void:
+	#how_too_cook()

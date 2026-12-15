@@ -3,3 +3,9 @@ res://Dialogic/Styles/text_bubble_style.tres
 res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Textbubble/speech_bubble.gdshader
 res://Scenes/Customers/customer_base.tscn
 res://Scripts/global.gd
+res://Dialogic/Characters/character_test.dch
+res://Assets/Themes/recipes_menu_font.tres
+res://Scenes/UIs/pop_up_recipe.tscn
+res://Scripts/UIs/recipes_menu.gd
+res://Scenes/UIs/recipes_menu.tscn
+>>>>>>> d85403de050403d0fdc7039f487656f08c203b30

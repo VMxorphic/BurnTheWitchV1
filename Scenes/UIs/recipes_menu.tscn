@@ -2,11 +2,12 @@
 
 [ext_resource type="Texture2D" uid="uid://dj57y3116o2mt" path="res://icon.svg" id="1_og7og"]
 [ext_resource type="Script" uid="uid://bpdmjy6sp5gtk" path="res://Scripts/UIs/recipes_menu.gd" id="1_xu8s2"]
+[ext_resource type="Texture2D" uid="uid://cruj11emqt1e8" path="res://Assets/UIs/recipe_menu_page.png" id="2_5u4nh"]
 [ext_resource type="Texture2D" uid="uid://d0fgdrumfmnrj" path="res://Assets/Foods/BlueberryMilkshakeS.png" id="2_13e1c"]
 [ext_resource type="Texture2D" uid="uid://cponfc7d33ly3" path="res://Assets/Foods/StrawberryMilkshakeS.png" id="3_8y718"]
-[ext_resource type="Texture2D" uid="uid://cpngcuitutd77" path="res://Assets/UIs/Icons/BookOpened.png" id="3_vpm2k"]
 [ext_resource type="Texture2D" uid="uid://dcpbsn8jeoayv" path="res://Assets/Foods/AppleMilkshakeS.png" id="4_lq2hd"]
 [ext_resource type="Texture2D" uid="uid://diya0vtkjg0k0" path="res://Assets/Foods/BloodshotEyeMilkshakeS.png" id="5_8y718"]
+[ext_resource type="Theme" uid="uid://dih6fwil5kyxc" path="res://Assets/Themes/recipes_menu_font.tres" id="5_gmjjt"]
 [ext_resource type="Texture2D" uid="uid://17bolek8wooo" path="res://Assets/Foods/DogTreatMilkshakeS.png" id="6_6c5aj"]
 [ext_resource type="Texture2D" uid="uid://dcwwdrfutdate" path="res://Assets/Foods/CrystalMilkshakeS.png" id="6_rax5p"]
 [ext_resource type="Texture2D" uid="uid://b1svpx50k63ax" path="res://Assets/Foods/FishMilkshakeS.png" id="8_6c5aj"]
@@ -20,6 +21,7 @@
 [ext_resource type="Texture2D" uid="uid://d32evx3wwdwy2" path="res://Assets/Foods/BasicCakeS.png" id="16_i7qvy"]
 [ext_resource type="Texture2D" uid="uid://djq2jgryi5oub" path="res://Assets/Foods/CarrotCakeS.png" id="17_etafg"]
 [ext_resource type="Texture2D" uid="uid://322fv5kticdg" path="res://Assets/Foods/BlueberryCakeS.png" id="18_cr1mu"]
+[ext_resource type="Texture2D" uid="uid://vofh8ufo6dhq" path="res://Assets/UIs/Icons/BookClosed.png" id="21_5u4nh"]
 
 [node name="RecipesMenu" type="Control" unique_id=573677174]
 layout_mode = 3
@@ -30,13 +32,37 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_xu8s2")
 
+[node name="TextureRect" type="TextureRect" parent="." unique_id=653497371]
+layout_mode = 0
+offset_left = 559.0
+offset_top = 48.0
+offset_right = 3559.0
+offset_bottom = 4048.0
+scale = Vector2(0.14169014, 0.14169014)
+texture = ExtResource("2_5u4nh")
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=831661926]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 47.999996
+offset_right = 3128.0
+offset_bottom = 4048.0
+scale = Vector2(0.14169014, 0.14169014)
+texture = ExtResource("2_5u4nh")
+flip_h = true
+
 [node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1318255489]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 586.0
+offset_top = 125.0
+offset_right = 27.053955
+offset_bottom = 203.33118
 grow_horizontal = 2
 grow_vertical = 2
+scale = Vector2(0.6691163, 0.6691163)
 offset_transform_enabled = true
 
 [node name="MarginContainer" type="MarginContainer" parent="ScrollContainer" unique_id=1974747499]
@@ -44,7 +70,7 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 offset_transform_enabled = true
-theme_override_constants/margin_top = 46
+theme_override_constants/margin_top = 47
 
 [node name="Recipe" type="GridContainer" parent="ScrollContainer/MarginContainer" unique_id=437493385]
 custom_minimum_size = Vector2(64, 64)
@@ -53,23 +79,43 @@ layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 6
 offset_transform_enabled = true
-theme_override_constants/h_separation = 200
-theme_override_constants/v_separation = 30
-columns = 3
+theme_override_constants/h_separation = 118
+theme_override_constants/v_separation = 18
+columns = 2
 
 [node name="MilkShakeBlueberry" type="TextureButton" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1971119267]
-custom_maximum_size = Vector2(128, 128)
+custom_maximum_size = Vector2(140, 140)
 layout_mode = 2
 texture_normal = ExtResource("2_13e1c")
 stretch_mode = 0
 
 [node name="MilkShakeStrawberry" type="TextureButton" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1585337797]
-custom_maximum_size = Vector2(128, 128)
+custom_maximum_size = Vector2(140, 140)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 texture_normal = ExtResource("3_8y718")
 stretch_mode = 0
+
+[node name="MilkShakeBlueberryLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=150876492]
+custom_minimum_size = Vector2(40, 90)
+custom_maximum_size = Vector2(40, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("5_gmjjt")
+text = "???"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="MilkShakeStrawberryLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1821474431]
+custom_minimum_size = Vector2(40, 90)
+custom_maximum_size = Vector2(40, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("5_gmjjt")
+text = "???"
+horizontal_alignment = 1
+autowrap_mode = 2
 
 [node name="MilkShakeApple" type="TextureButton" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1109467565]
 custom_maximum_size = Vector2(128, 128)
@@ -79,24 +125,6 @@ size_flags_vertical = 4
 texture_normal = ExtResource("4_lq2hd")
 stretch_mode = 0
 
-[node name="MilkShakeBlueberryLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=150876492]
-layout_mode = 2
-size_flags_horizontal = 4
-text = "???"
-horizontal_alignment = 1
-
-[node name="MilkShakeStrawberryLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1821474431]
-layout_mode = 2
-size_flags_horizontal = 4
-text = "???"
-horizontal_alignment = 1
-
-[node name="MilkShakeAppleLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=2011698347]
-layout_mode = 2
-size_flags_horizontal = 4
-text = "???"
-horizontal_alignment = 1
-
 [node name="MilkShakeBloodshoteye" type="TextureButton" parent="ScrollContainer/MarginContainer/Recipe" unique_id=515250677]
 custom_maximum_size = Vector2(128, 128)
 layout_mode = 2
@@ -104,6 +132,26 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 texture_normal = ExtResource("5_8y718")
 stretch_mode = 0
+
+[node name="MilkShakeAppleLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=2011698347]
+custom_minimum_size = Vector2(40, 90)
+custom_maximum_size = Vector2(40, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("5_gmjjt")
+text = "???"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="MilkShakeBloodshoteyeLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=2061445371]
+custom_minimum_size = Vector2(40, 90)
+custom_maximum_size = Vector2(40, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("5_gmjjt")
+text = "???"
+horizontal_alignment = 1
+autowrap_mode = 2
 
 [node name="MilkShakeCrystal" type="TextureButton" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1112734577]
 custom_maximum_size = Vector2(128, 128)
@@ -121,23 +169,25 @@ size_flags_vertical = 4
 texture_normal = ExtResource("6_6c5aj")
 stretch_mode = 0
 
-[node name="MilkShakeBloodshoteyeLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=2061445371]
-layout_mode = 2
-size_flags_horizontal = 4
-text = "???"
-horizontal_alignment = 1
-
 [node name="MilkShakeCrystalLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=961893315]
+custom_minimum_size = Vector2(40, 90)
+custom_maximum_size = Vector2(40, 90)
 layout_mode = 2
 size_flags_horizontal = 4
+theme = ExtResource("5_gmjjt")
 text = "???"
 horizontal_alignment = 1
+autowrap_mode = 2
 
 [node name="MilkShakeBicuitFrappeLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=75318534]
+custom_minimum_size = Vector2(40, 90)
+custom_maximum_size = Vector2(40, 90)
 layout_mode = 2
 size_flags_horizontal = 4
+theme = ExtResource("5_gmjjt")
 text = "???"
 horizontal_alignment = 1
+autowrap_mode = 2
 
 [node name="MilkShakeFish" type="TextureButton" parent="ScrollContainer/MarginContainer/Recipe" unique_id=746810272]
 custom_maximum_size = Vector2(128, 128)
@@ -156,6 +206,26 @@ size_flags_vertical = 4
 texture_normal = ExtResource("9_axxha")
 stretch_mode = 0
 
+[node name="MilkShakeFishLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=636624081]
+custom_minimum_size = Vector2(40, 90)
+custom_maximum_size = Vector2(40, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("5_gmjjt")
+text = "???"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="MilkshakeBasicLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=262088885]
+custom_minimum_size = Vector2(40, 90)
+custom_maximum_size = Vector2(40, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("5_gmjjt")
+text = "???"
+horizontal_alignment = 1
+autowrap_mode = 2
+
 [node name="StrawberryCake" type="TextureButton" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1779568419]
 custom_maximum_size = Vector2(128, 128)
 layout_mode = 2
@@ -163,24 +233,6 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 texture_normal = ExtResource("10_5u4nh")
 stretch_mode = 0
-
-[node name="MilkShakeFishLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=636624081]
-layout_mode = 2
-size_flags_horizontal = 4
-text = "???"
-horizontal_alignment = 1
-
-[node name="MilkshakeBasicLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=262088885]
-layout_mode = 2
-size_flags_horizontal = 4
-text = "???"
-horizontal_alignment = 1
-
-[node name="StrawberryCakeLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1193596076]
-layout_mode = 2
-size_flags_horizontal = 4
-text = "???"
-horizontal_alignment = 1
 
 [node name="AppleCake" type="TextureButton" parent="ScrollContainer/MarginContainer/Recipe" unique_id=2015864531]
 custom_minimum_size = Vector2(128, 128)
@@ -190,6 +242,26 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 texture_normal = ExtResource("11_gmjjt")
 stretch_mode = 0
+
+[node name="StrawberryCakeLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1193596076]
+custom_minimum_size = Vector2(40, 90)
+custom_maximum_size = Vector2(40, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("5_gmjjt")
+text = "???"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="AppleCakeLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1497041644]
+custom_minimum_size = Vector2(40, 90)
+custom_maximum_size = Vector2(40, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("5_gmjjt")
+text = "???"
+horizontal_alignment = 1
+autowrap_mode = 2
 
 [node name="BloodyCake" type="TextureButton" parent="ScrollContainer/MarginContainer/Recipe" unique_id=341330907]
 custom_minimum_size = Vector2(128, 128)
@@ -209,23 +281,25 @@ size_flags_vertical = 4
 texture_normal = ExtResource("13_8xuw3")
 stretch_mode = 0
 
-[node name="AppleCakeLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1497041644]
-layout_mode = 2
-size_flags_horizontal = 4
-text = "???"
-horizontal_alignment = 1
-
 [node name="BloodyCakeLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1427039427]
+custom_minimum_size = Vector2(40, 90)
+custom_maximum_size = Vector2(40, 90)
 layout_mode = 2
 size_flags_horizontal = 4
+theme = ExtResource("5_gmjjt")
 text = "???"
 horizontal_alignment = 1
+autowrap_mode = 2
 
 [node name="FishCakeLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1159903191]
+custom_minimum_size = Vector2(40, 90)
+custom_maximum_size = Vector2(40, 90)
 layout_mode = 2
 size_flags_horizontal = 4
+theme = ExtResource("5_gmjjt")
 text = "???"
 horizontal_alignment = 1
+autowrap_mode = 2
 
 [node name="BiscuitCake" type="TextureButton" parent="ScrollContainer/MarginContainer/Recipe" unique_id=2127044807]
 custom_minimum_size = Vector2(128, 128)
@@ -245,6 +319,26 @@ size_flags_vertical = 4
 texture_normal = ExtResource("15_ayx01")
 stretch_mode = 0
 
+[node name="BiscuitCakeLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=423504639]
+custom_minimum_size = Vector2(40, 90)
+custom_maximum_size = Vector2(40, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("5_gmjjt")
+text = "???"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="CrystalCakeLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1552712772]
+custom_minimum_size = Vector2(40, 90)
+custom_maximum_size = Vector2(40, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("5_gmjjt")
+text = "???"
+horizontal_alignment = 1
+autowrap_mode = 2
+
 [node name="BasicCake" type="TextureButton" parent="ScrollContainer/MarginContainer/Recipe" unique_id=318042541]
 custom_minimum_size = Vector2(128, 128)
 custom_maximum_size = Vector2(128, 128)
@@ -254,24 +348,6 @@ size_flags_vertical = 4
 texture_normal = ExtResource("16_i7qvy")
 stretch_mode = 0
 
-[node name="BiscuitCakeLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=423504639]
-layout_mode = 2
-size_flags_horizontal = 4
-text = "???"
-horizontal_alignment = 1
-
-[node name="CrystalCakeLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1552712772]
-layout_mode = 2
-size_flags_horizontal = 4
-text = "???"
-horizontal_alignment = 1
-
-[node name="BasicCakeLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1783465000]
-layout_mode = 2
-size_flags_horizontal = 4
-text = "???"
-horizontal_alignment = 1
-
 [node name="CarrotCake" type="TextureButton" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1148905989]
 custom_minimum_size = Vector2(128, 128)
 custom_maximum_size = Vector2(128, 128)
@@ -280,6 +356,26 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 texture_normal = ExtResource("17_etafg")
 stretch_mode = 0
+
+[node name="BasicCakeLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1783465000]
+custom_minimum_size = Vector2(40, 90)
+custom_maximum_size = Vector2(40, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("5_gmjjt")
+text = "???"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="CarrotCakeLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=206747627]
+custom_minimum_size = Vector2(40, 90)
+custom_maximum_size = Vector2(40, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("5_gmjjt")
+text = "???"
+horizontal_alignment = 1
+autowrap_mode = 2
 
 [node name="BlueberryCake" type="TextureButton" parent="ScrollContainer/MarginContainer/Recipe" unique_id=964385095]
 custom_minimum_size = Vector2(128, 128)
@@ -299,23 +395,25 @@ size_flags_vertical = 4
 texture_normal = ExtResource("1_og7og")
 stretch_mode = 0
 
-[node name="CarrotCakeLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=206747627]
-layout_mode = 2
-size_flags_horizontal = 4
-text = "???"
-horizontal_alignment = 1
-
 [node name="BlueberryCakeLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1727642542]
+custom_minimum_size = Vector2(40, 90)
+custom_maximum_size = Vector2(40, 90)
 layout_mode = 2
 size_flags_horizontal = 4
+theme = ExtResource("5_gmjjt")
 text = "???"
 horizontal_alignment = 1
+autowrap_mode = 2
 
 [node name="BadPuddingLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1266973411]
+custom_minimum_size = Vector2(40, 90)
+custom_maximum_size = Vector2(40, 90)
 layout_mode = 2
 size_flags_horizontal = 4
+theme = ExtResource("5_gmjjt")
 text = "???"
 horizontal_alignment = 1
+autowrap_mode = 2
 
 [node name="StrawberryPudding" type="TextureButton" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1376299121]
 custom_minimum_size = Vector2(128, 128)
@@ -335,32 +433,25 @@ size_flags_vertical = 4
 texture_normal = ExtResource("1_og7og")
 stretch_mode = 0
 
-[node name="ApplePudding" type="TextureButton" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1477329711]
-custom_minimum_size = Vector2(128, 128)
-custom_maximum_size = Vector2(128, 128)
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-texture_normal = ExtResource("1_og7og")
-stretch_mode = 0
-
 [node name="StrawberryPuddingLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1878860067]
+custom_minimum_size = Vector2(40, 90)
+custom_maximum_size = Vector2(40, 90)
 layout_mode = 2
 size_flags_horizontal = 4
+theme = ExtResource("5_gmjjt")
 text = "???"
 horizontal_alignment = 1
+autowrap_mode = 2
 
 [node name="BlueberryPuddingLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1607200604]
+custom_minimum_size = Vector2(40, 90)
+custom_maximum_size = Vector2(40, 90)
 layout_mode = 2
 size_flags_horizontal = 4
+theme = ExtResource("5_gmjjt")
 text = "???"
 horizontal_alignment = 1
-
-[node name="ApplePuddingLabel" type="Label" parent="ScrollContainer/MarginContainer/Recipe" unique_id=1706143239]
-layout_mode = 2
-size_flags_horizontal = 4
-text = "???"
-horizontal_alignment = 1
+autowrap_mode = 2
 
 [node name="TextureButton" type="TextureButton" parent="." unique_id=909944199]
 layout_mode = 1
@@ -369,11 +460,70 @@ anchor_left = 0.021000002
 anchor_top = 0.025
 anchor_right = 0.021000002
 anchor_bottom = 0.025
-offset_left = 991.8081
-offset_top = -0.20000076
-offset_right = 1991.8081
-offset_bottom = 999.8
-scale = Vector2(0.09736854, 0.09736854)
-texture_normal = ExtResource("3_vpm2k")
+offset_left = 882.808
+offset_top = -8.200001
+offset_right = 4382.808
+offset_bottom = 3491.8
+scale = Vector2(0.02283434, 0.021939963)
+texture_normal = ExtResource("21_5u4nh")
 
+[node name="BigRecipe" type="TextureRect" parent="." unique_id=278628206]
+layout_mode = 0
+offset_left = 199.0
+offset_top = 161.0
+offset_right = 327.0
+offset_bottom = 289.0
+scale = Vector2(2.1338725, 2.1338725)
+texture = ExtResource("1_og7og")
+
+[node name="HowToCookLabel" type="Label" parent="." unique_id=2130134255]
+layout_mode = 0
+offset_left = 260.0
+offset_top = 95.0
+offset_right = 423.0
+offset_bottom = 121.0
+theme = ExtResource("5_gmjjt")
+text = "How to Cook"
+
+[node name="RecipeNameLabel" type="Label" parent="." unique_id=487606278]
+layout_mode = 0
+offset_left = 263.0
+offset_top = 451.0
+offset_right = 416.0
+offset_bottom = 477.0
+theme = ExtResource("5_gmjjt")
+text = "Recipe Name"
+
+[node name="IngredientsNamesLabel" type="Label" parent="." unique_id=1051155613]
+custom_minimum_size = Vector2(350, 100)
+custom_maximum_size = Vector2(350, 100)
+propagate_maximum_size = true
+layout_mode = 0
+offset_left = 149.0
+offset_top = 501.0
+offset_right = 499.0
+offset_bottom = 601.0
+theme = ExtResource("5_gmjjt")
+text = "Ingredients: "
+
+[connection signal="pressed" from="ScrollContainer/MarginContainer/Recipe/MilkShakeBlueberry" to="." method="_on_milk_shake_blueberry_pressed"]
+[connection signal="pressed" from="ScrollContainer/MarginContainer/Recipe/MilkShakeStrawberry" to="." method="_on_milk_shake_strawberry_pressed"]
+[connection signal="pressed" from="ScrollContainer/MarginContainer/Recipe/MilkShakeApple" to="." method="_on_milk_shake_apple_pressed"]
+[connection signal="pressed" from="ScrollContainer/MarginContainer/Recipe/MilkShakeBloodshoteye" to="." method="_on_milk_shake_bloodshoteye_pressed"]
+[connection signal="pressed" from="ScrollContainer/MarginContainer/Recipe/MilkShakeCrystal" to="." method="_on_milk_shake_crystal_pressed"]
+[connection signal="pressed" from="ScrollContainer/MarginContainer/Recipe/MilkShakeBisicuitFrappe" to="." method="_on_milk_shake_bisicuit_frappe_pressed"]
+[connection signal="pressed" from="ScrollContainer/MarginContainer/Recipe/MilkShakeFish" to="." method="_on_milk_shake_fish_pressed"]
+[connection signal="pressed" from="ScrollContainer/MarginContainer/Recipe/MilkShakeBasic" to="." method="_on_milk_shake_basic_pressed"]
+[connection signal="pressed" from="ScrollContainer/MarginContainer/Recipe/StrawberryCake" to="." method="_on_strawberry_cake_pressed"]
+[connection signal="pressed" from="ScrollContainer/MarginContainer/Recipe/AppleCake" to="." method="_on_apple_cake_pressed"]
+[connection signal="pressed" from="ScrollContainer/MarginContainer/Recipe/BloodyCake" to="." method="_on_bloody_cake_pressed"]
+[connection signal="pressed" from="ScrollContainer/MarginContainer/Recipe/FishCake" to="." method="_on_fish_cake_pressed"]
+[connection signal="pressed" from="ScrollContainer/MarginContainer/Recipe/BiscuitCake" to="." method="_on_biscuit_cake_pressed"]
+[connection signal="pressed" from="ScrollContainer/MarginContainer/Recipe/CrystalCake" to="." method="_on_crystal_cake_pressed"]
+[connection signal="pressed" from="ScrollContainer/MarginContainer/Recipe/BasicCake" to="." method="_on_basic_cake_pressed"]
+[connection signal="pressed" from="ScrollContainer/MarginContainer/Recipe/CarrotCake" to="." method="_on_carrot_cake_pressed"]
+[connection signal="pressed" from="ScrollContainer/MarginContainer/Recipe/BlueberryCake" to="." method="_on_blueberry_cake_pressed"]
+[connection signal="pressed" from="ScrollContainer/MarginContainer/Recipe/BadPudding" to="." method="_on_bad_pudding_pressed"]
+[connection signal="pressed" from="ScrollContainer/MarginContainer/Recipe/StrawberryPudding" to="." method="_on_strawberry_pudding_pressed"]
+[connection signal="pressed" from="ScrollContainer/MarginContainer/Recipe/Blueberrypudding" to="." method="_on_blueberrypudding_pressed"]
 [connection signal="pressed" from="TextureButton" to="." method="_on_texture_button_pressed"]

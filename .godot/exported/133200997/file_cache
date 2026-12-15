@@ -113,7 +113,7 @@ res://addons/dialogic/Modules/Text/settings_text.tscn::97ec25dbd9bdb6bcf60ea8d8a
 res://addons/dialogic/Modules/Variable/variables_editor/variables_editor.tscn::536582f77ff4d2a16d75d09109287d32::1792458119::res://.godot/exported/133200997/export-81d6117e9fbfcc345d9d0dd8f77e3c55-variables_editor.scn
 res://addons/godot_super-wakatime/api_key_prompt.tscn::a6988a5ba43d5aa92a08f216c1db28db::1792458119::res://.godot/exported/133200997/export-cd8705cb5e2533bd79c64579ac674dae-api_key_prompt.scn
 res://addons/godot_super-wakatime/counter.tscn::7f13ad35960e259f6de719f9785ce249::1792458119::res://.godot/exported/133200997/export-4af6c9115c1c285af5925fa1ce6a526e-counter.scn
-res://Dialogic/Styles/text_bubble_style.tres::4c13b24ebbba3eb015a3f469b3f0c04c::1795146260::res://.godot/exported/133200997/export-2d908a348e4a72b3a2011591b5974c22-text_bubble_style.res
+res://Dialogic/Styles/text_bubble_style.tres::4c13b24ebbba3eb015a3f469b3f0c04c::1796213438::res://.godot/exported/133200997/export-2d908a348e4a72b3a2011591b5974c22-text_bubble_style.res
 res://Scenes/Cookware/Pot.tscn::8a7b20b511d802ccc31afb30fd58b1ed::1794239609::res://.godot/exported/133200997/export-a8211551f269be18eb05bed9c6987e6b-Pot.scn
 res://Scenes/Cookware/shelf.tscn::d16c7434fb2648ba36eec6871116d741::1795017802::res://.godot/exported/133200997/export-f7faefa7599dc3c575edba9bc3604a9c-shelf.scn
 res://Scenes/Customers/customer_base.tscn::375a53ffc3e6044a19bfd013955d064e::1794929317::res://.godot/exported/133200997/export-9ead9110d087b82080eef0165b3e59a5-customer_base.scn
@@ -123,15 +123,15 @@ res://Scenes/Foods/carrot_ingredient.tscn::6adc98ff40748dc0817413928c90d194::179
 res://Scenes/Foods/herbs_ingredient.tscn::fa4eb1086a828bb5c3fbfb273d41d405::1792458117::res://.godot/exported/133200997/export-c0c2d5303619d31bc163b9896bf682c6-herbs_ingredient.scn
 res://Scenes/Foods/milk_ingredient.tscn::e45744a9928bce707285cd62b4b4aed5::1792458117::res://.godot/exported/133200997/export-0cf59f342a8b73cc31cd40e599a435da-milk_ingredient.scn
 res://Scenes/Foods/tofu_ingredient.tscn::5f01337750638c037fcfcd7d801fe7c9::1792458117::res://.godot/exported/133200997/export-8b7fd7105184d8663448dce9b7df8acf-tofu_ingredient.scn
-res://Scenes/UIs/main_menu.tscn::a931448e7decad7a378d02dff7ae2439::1795017802::res://.godot/exported/133200997/export-d5ee2c8ebe22b349611a3ee5b6133e4f-main_menu.scn
+res://Scenes/UIs/main_menu.tscn::1bb402ac9ec2665a6d4f114261580ea5::1796213438::res://.godot/exported/133200997/export-d5ee2c8ebe22b349611a3ee5b6133e4f-main_menu.scn
 res://Scenes/UIs/pause_menu.tscn::a6bebac4e36e2427f5ca892b74d0c44e::1792458117::res://.godot/exported/133200997/export-d0893d7abb610df66ac90f8276b8a518-pause_menu.scn
 res://Scenes/UIs/platform.tscn::150145b36279e7c8c23ff620859c9c39::1792458117::res://.godot/exported/133200997/export-155bbc6cdf6cde0c70947ece95197d9f-platform.scn
-res://Scenes/UIs/pop_up_recipe.tscn::8bbf2370b01e14461b7dba399132d837::1795140561::res://.godot/exported/133200997/export-5a3a7274ba4844d84b8f13f1a3dcf52d-pop_up_recipe.scn
-res://Scenes/UIs/recipes_menu.tscn::8b0ea7eb7114bfbca06de899368764fa::1795146736::res://.godot/exported/133200997/export-1dcf61933d9cb101504654d5526c13b3-recipes_menu.scn
-res://Scenes/game.tscn::ade57130d5dc99d1a09b98790b84e3b9::1795147012::res://.godot/exported/133200997/export-d45e16ca8d170891778b9dcfa9c69e68-game.scn
+res://Scenes/UIs/pop_up_recipe.tscn::7d7ec50ba7f2c5529d42b12b46752afe::1796219284::res://.godot/exported/133200997/export-5a3a7274ba4844d84b8f13f1a3dcf52d-pop_up_recipe.scn
+res://Scenes/UIs/recipes_menu.tscn::4b4845d5892241f39d396947966983b0::1796141862::res://.godot/exported/133200997/export-1dcf61933d9cb101504654d5526c13b3-recipes_menu.scn
+res://Scenes/game.tscn::87e357ca7545708e799f45b2ba6e6628::1796138436::res://.godot/exported/133200997/export-d45e16ca8d170891778b9dcfa9c69e68-game.scn
 res://default_bus_layout.tres::cfee6a3c6c4ab47182d4a619328ba104::1792458119::res://.godot/exported/133200997/export-19246414aa9fb561ced4b8dce477acec-default_bus_layout.res
-res://Scenes/front_counter.tscn::191792627429b3a866e825e8480a202c::1795146661::res://.godot/exported/133200997/export-cb6258a30280b7626471e89f3bd24885-front_counter.scn
-res://Assets/Themes/recipes_menu_font.tres::3658061d53d9122db3a745c8ad40b26e::1792458116::res://.godot/exported/133200997/export-62e47718c3abcf50f0cccf5c17e62271-recipes_menu_font.res
+res://Scenes/front_counter.tscn::684e3fcf7c7abbaeac80d86ca55b1a46::1795622826::res://.godot/exported/133200997/export-cb6258a30280b7626471e89f3bd24885-front_counter.scn
+res://Assets/Themes/recipes_menu_font.tres::145ab46051f2d3df2620147d8f3f55ba::1796219284::res://.godot/exported/133200997/export-62e47718c3abcf50f0cccf5c17e62271-recipes_menu_font.res
 res://Dialogic/TextbubbleLayer/custom_textbubble_layer.tscn::683a981eb023ce09b5fd928719b26301::1792458116::res://.godot/exported/133200997/export-27430ce7af18f872a4c9b20720ad26b2-custom_textbubble_layer.scn
 res://Scenes/Cookware/window.tscn::34760ecb669def87442e53cc0465c8e1::1795145039::res://.godot/exported/133200997/export-8233f110499b89628c9b6b8da3a0cc7d-window.scn
 res://Scenes/Foods/bloody_ingredient.tscn::4e893719d937d8bde224a4ccfcd538c0::1792458116::res://.godot/exported/133200997/export-bea08871b3c997bf1e63ab4882c63812-bloody_ingredient.scn
@@ -145,7 +145,7 @@ res://Scenes/scene_manager.tscn::7a3e50832f303778fa2d1649ac4daf53::1794234879::r
 res://Scenes/start.tscn::e30f86c63f8ab35ce1f743017bdc4964::1792458117::res://.godot/exported/133200997/export-99a5d1e8133907b80507e3bef01afe5d-start.scn
 res://Scenes/Foods/fish_ingredient.tscn::8c79db1803acee1593477f87ed973a89::1792507865::res://.godot/exported/133200997/export-ef8bdcc2fdb4900d4b1e1601eb03c844-fish_ingredient.scn
 res://Scenes/Foods/flour_ingredient.tscn::de2e127d82434a110c96eb1ab7e46a99::1794318592::res://.godot/exported/133200997/export-b66a6197d25ce5ddb4753aff36083e69-flour_ingredient.scn
-res://Scenes/UIs/market_menu.tscn::34eed3e83034f048a55d62874f34f6c4::1792594525::res://.godot/exported/133200997/export-fa16b8e99260dc0e8dab45297670fd1e-market_menu.scn
+res://Scenes/UIs/market_menu.tscn::41e333f508db0bdadb4b540ce703a660::1795537715::res://.godot/exported/133200997/export-fa16b8e99260dc0e8dab45297670fd1e-market_menu.scn
 res://Scenes/Completed Recipes/apple_cake.tscn::ff96daa118dee4e8ae5cf850bb067f00::1795140222::res://.godot/exported/133200997/export-5c8e209312e1944ea62d8d084ff3d312-apple_cake.scn
 res://Scenes/Completed Recipes/apple_milkshake.tscn::41fce2a98ca2c1abf96d37060554a0b4::1795017426::res://.godot/exported/133200997/export-52b0d285db0895f03805440236d36bde-apple_milkshake.scn
 res://Scenes/Completed Recipes/basic_cake.tscn::68a4284a62c53ad6da8d03218351f5b6::1795140250::res://.godot/exported/133200997/export-13c5334febc28c939292c2f43cc5988b-basic_cake.scn

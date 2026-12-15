@@ -6,9 +6,13 @@ HBoxContainer
 Label
 PanelContainer
 ProgressBar
+TextureRect
 CollisionShape2D
 Sprite2D
 VBoxContainer
 StaticBody2D
 RigidBody2D
 Area2D
+CollisionPolygon2D
+TextureButton
+GridContainer
