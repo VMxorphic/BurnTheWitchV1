@@ -22,9 +22,9 @@ disabled = true
 [node name="Button" type="Button" parent="." unique_id=1272160327]
 modulate = Color(1, 1, 1, 0.007843138)
 offset_left = -89.00001
-offset_top = -34.0
+offset_top = -53.0
 offset_right = -81.00001
-offset_bottom = -26.0
+offset_bottom = -45.0
 scale = Vector2(22.18046, 13.796312)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

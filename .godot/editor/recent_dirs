@@ -1,4 +1,11 @@
+res://Scripts/UIs/
+res://Assets/Animations/Main menu/
+res://addons/dialogic/Example Assets/Fonts/
+res://Dialogic/Timelines/Kitsune/
+res://Dialogic/Timelines/customer_base/
 res://Dialogic/Timelines/Opossum/
+res://Dialogic/Timelines/Cerberus/
+res://Scenes/UIs/
 res://Scripts/Cookware/
 res://Scenes/Cookware/
 res://Scripts/Completed Recipes/
@@ -9,8 +16,6 @@ res://Assets/Scenes/Front counter/
 res://Assets/Customers/Kitsune/
 res://Dialogic/Characters/
 res://Assets/Scenes/
-res://Scripts/UIs/
-res://Scenes/UIs/
 res://Dialogic/TextbubbleLayer/
 res://Dialogic/
 res://Dialogic/Styles/

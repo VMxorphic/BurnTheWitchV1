@@ -1,5 +1,5 @@
-res://Scenes/UIs/main_menu.tscn
+res://Scenes/start.tscn
 res://Dialogic/Styles/text_bubble_style.tres
 res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Textbubble/speech_bubble.gdshader
-res://Dialogic/Characters/character_test.dch
-res://Scenes/start.tscn
+res://Scenes/Customers/customer_base.tscn
+res://Scripts/global.gd

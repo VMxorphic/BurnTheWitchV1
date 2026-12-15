@@ -1,9 +1,13 @@
 [gd_scene format=3 uid="uid://del4ks4kaquvq"]
 
+[ext_resource type="FontFile" uid="uid://derogjq5gh4ag" path="res://addons/dialogic/Example Assets/Fonts/SpecialElite-Regular.ttf" id="1_nc175"]
+[ext_resource type="Script" uid="uid://667ly6wg0o20" path="res://Scripts/UIs/day_passed.gd" id="1_nk8m5"]
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nk8m5"]
 bg_color = Color(0.76557136, 0.52075595, 0.57815915, 1)
 
-[node name="win" type="Node2D" unique_id=580949542]
+[node name="day passed screen" type="Node2D" unique_id=580949542]
+script = ExtResource("1_nk8m5")
 
 [node name="Panel" type="Panel" parent="." unique_id=1156981375]
 offset_top = -8.0
@@ -13,13 +17,23 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 theme_override_styles/panel = SubResource("StyleBoxFlat_nk8m5")
 
-[node name="Label" type="Label" parent="." unique_id=255595655]
-offset_left = 64.0
-offset_top = 104.0
-offset_right = 1085.0
-offset_bottom = 528.0
+[node name="day passed" type="Label" parent="." unique_id=255595655]
+offset_left = 392.0
+offset_top = 160.0
+offset_right = 813.0
+offset_bottom = 272.0
+theme_override_fonts/font = ExtResource("1_nc175")
 theme_override_font_sizes/font_size = 70
-text = "Day Passed
-
-Thanks for playing the demo!!!"
+text = "Day Passed"
 horizontal_alignment = 1
+
+[node name="continue" type="Button" parent="." unique_id=352963797]
+offset_left = 456.0
+offset_top = 376.0
+offset_right = 704.0
+offset_bottom = 472.0
+theme_override_fonts/font = ExtResource("1_nc175")
+theme_override_font_sizes/font_size = 44
+text = "continue"
+
+[connection signal="pressed" from="continue" to="." method="_on_continue_pressed"]

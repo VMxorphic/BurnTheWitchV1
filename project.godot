@@ -32,6 +32,8 @@ MoneyAmount="*uid://3qeqw4qs2ekt"
 DayNightCycleManager="*uid://b267korhpbnhi"
 SavingSystem="*uid://dyhir8pf4dtnk"
 GlobalMarket="*uid://6gq8nyhf3txc"
+Currency="*uid://ui15buuowy34"
+DayPassed="*uid://667ly6wg0o20"
 
 [dialogic]
 
@@ -40,18 +42,22 @@ directories/dch_directory={
 }
 directories/dtl_directory={
 "cerberus_order": "res://Dialogic/Timelines/Cerberus/cerberus_order.dtl",
+"cerberus_order_2": "res://Dialogic/Timelines/Cerberus/cerberus_order_2.dtl",
 "cerberus_restate": "res://Dialogic/Timelines/Cerberus/cerberus_restate.dtl",
 "cerberus_right": "res://Dialogic/Timelines/Cerberus/cerberus_right.dtl",
 "cerberus_wrong": "res://Dialogic/Timelines/Cerberus/cerberus_wrong.dtl",
 "grey_order": "res://Dialogic/Timelines/customer_base/grey_order.dtl",
+"grey_order_2": "res://Dialogic/Timelines/customer_base/grey_order_2.dtl",
 "grey_restate": "res://Dialogic/Timelines/customer_base/grey_restate.dtl",
 "grey_right": "res://Dialogic/Timelines/customer_base/grey_right.dtl",
 "grey_wrong": "res://Dialogic/Timelines/customer_base/grey_wrong.dtl",
 "kitsune_order": "res://Dialogic/Timelines/Kitsune/kitsune_order.dtl",
+"kitsune_order_2": "res://Dialogic/Timelines/Kitsune/kitsune_order_2.dtl",
 "kitsune_restate": "res://Dialogic/Timelines/Kitsune/kitsune_restate.dtl",
 "kitsune_right": "res://Dialogic/Timelines/Kitsune/kitsune_right.dtl",
 "kitsune_wrong": "res://Dialogic/Timelines/Kitsune/kitsune_wrong.dtl",
 "opossum_order": "res://Dialogic/Timelines/Opossum/opossum_order.dtl",
+"opossum_order_2": "res://Dialogic/Timelines/Opossum/opossum_order_2.dtl",
 "opossum_restate": "res://Dialogic/Timelines/Opossum/opossum_restate.dtl",
 "opossum_right": "res://Dialogic/Timelines/Opossum/opossum_right.dtl",
 "opossum_wrong": "res://Dialogic/Timelines/Opossum/opossum_wrong.dtl"

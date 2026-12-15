@@ -19,14 +19,15 @@ const opossum_neutral = preload("res://Assets/Customers/opossum/Opossum_neutral.
 
 const customer_sprites: Array = [grey_neutral, kitsune_neutral, cerberus_neutral, opossum_neutral]
 var current_customer = null
+const customer_order_options: Array = ["_order", "_order_2"]
 
 #var week = int((DayNightCycleManager.time/ DayNightCycleManager.GAME_MINUTE_DURATION)/DayNightCycleManager.MINUTES_PER_DAY)
-var customers_allowed_per_day = 10 #round(2 + week*1.5)
-var total_customers_served = 0
+var customers_allowed_per_day = Global.customers_allowed_per_day
+var total_customers_served = Global.total_customers_served
 
 func _ready() -> void:
 	_spawn_customer()
-
+	Global.day_passed_button_pressed.connect(_update_internal_customer_variables)
 
 func _spawn_customer() -> void:
 	if total_customers_served < customers_allowed_per_day:
@@ -46,8 +47,8 @@ func _spawn_customer() -> void:
 			collision_shape_2d.scale = Vector2(1,1)
 			sprite_2d.scale = Vector2(0.07,0.07)
 			
-		
-		
+
+
 		if Global.line_spot_1_occupied == false:
 			#gets a random order, 1 to x items
 			print("Spawned customer")
@@ -64,6 +65,17 @@ func _spawn_customer() -> void:
 	
 	elif total_customers_served == customers_allowed_per_day:
 		SceneManager.switch_scene(SceneManager.day_passed)
+		
+
+
+#After a new day passes the customer varibles will update
+func _update_internal_customer_variables():
+	customers_allowed_per_day = Global.customers_allowed_per_day
+	total_customers_served = Global.total_customers_served
+	
+	#Spawn a new customer
+	_spawn_customer()
+
 
 func _inital_timeline():
 	#Dialogic
@@ -72,7 +84,7 @@ func _inital_timeline():
 	layout.register_character(character_resource, speech_bubble_marker_2d)
 	
 	
-	Dialogic.start(current_customer.to_lower() + "_order")
+	Dialogic.start(current_customer.to_lower() + customer_order_options.pick_random())
 	#print("timeline started ", current_customer.to_lower() + "_order")
  
 	await Dialogic.timeline_ended
@@ -112,10 +124,15 @@ func _on_customer_hitbox_entered(body: RigidBody2D) -> void:
 				Global.order.sort()
 				body.queue_free()
 				Global.food_still_needed.erase(body.get_recipe_name())
+				
+				#Currency 
+				Global._add_runes(5)
+				
 				print("food_recieved: ", food_recieved)
 
 			if food_recieved == Global.order:
 				Dialogic.start(current_customer.to_lower() + "_right")
+				Global._update_customer_amount(1)
 				await Dialogic.timeline_ended
 				_out_tween()
 

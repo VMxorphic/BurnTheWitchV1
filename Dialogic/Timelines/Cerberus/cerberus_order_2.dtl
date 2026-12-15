@@ -1,0 +1,2 @@
+Characters/character_test: Greetings, may I order a {" &  ".join(Global.order)}.
+Characters/character_test: My utmost gratitude.

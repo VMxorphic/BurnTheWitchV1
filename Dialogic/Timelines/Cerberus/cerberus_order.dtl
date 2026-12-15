@@ -1,2 +1,2 @@
 Characters/character_test: Hello, it would be my greatest pleasure to order a {" &  ".join(Global.order)}.
-Characters/character_test: Thank you.
+Characters/character_test: Much obliged.

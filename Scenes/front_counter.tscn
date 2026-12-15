@@ -8,6 +8,8 @@
 [ext_resource type="PackedScene" uid="uid://cx0cn502uvolg" path="res://Scenes/Customers/customer_base.tscn" id="4_f001j"]
 [ext_resource type="Texture2D" uid="uid://b6v2flnsaqj3" path="res://Assets/Scenes/Front counter/foodstand.png" id="5_b287h"]
 [ext_resource type="PackedScene" uid="uid://df3bbhcu7xa72" path="res://Scenes/Cookware/trash_can.tscn" id="7_41tiw"]
+[ext_resource type="PackedScene" uid="uid://ui15buuowy34" path="res://Scenes/UIs/currency.tscn" id="9_jrqfw"]
+[ext_resource type="PackedScene" uid="uid://b87w4b0bo4sb3" path="res://Scenes/UIs/customer_amount.tscn" id="10_k4j70"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rfn2y"]
 size = Vector2(1153, 73)
@@ -67,5 +69,11 @@ text = "Kitchen"
 
 [node name="TrashCan" parent="." unique_id=749945432 instance=ExtResource("7_41tiw")]
 position = Vector2(1080, 456)
+
+[node name="Currency" parent="." unique_id=972800347 instance=ExtResource("9_jrqfw")]
+position = Vector2(-23, -12)
+
+[node name="customer_amount" parent="Currency" unique_id=696789864 instance=ExtResource("10_k4j70")]
+position = Vector2(177, 0)
 
 [connection signal="pressed" from="ToKitchenButton" to="." method="_on_kitchen_button_pressed"]

@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://dyl6hods07jsf" path="res://Assets/Foods/carrotbowl.png" id="2_jlq4n"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sdo8n"]
-size = Vector2(77, 77)
+size = Vector2(77, 72)
 
 [node name="carrot bowl" type="StaticBody2D" unique_id=615555002]
 script = ExtResource("1_3vu2r")
@@ -15,7 +15,7 @@ region_enabled = true
 region_rect = Rect2(831.8439, 112.99728, 143.99219, 151.4144)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1944655576]
-position = Vector2(-6.5, 22.5)
+position = Vector2(-6.5, 20)
 shape = SubResource("RectangleShape2D_sdo8n")
 disabled = true
 

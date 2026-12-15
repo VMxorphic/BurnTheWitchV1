@@ -62,7 +62,29 @@ var current_customer = null
 #Keep track of if a customer is waiting for food or not
 var line_spot_1_occupied = false
 
+
 #Charatcer order
 var order: Array=[]
 #Keeps track of what food the customer still needs
 var food_still_needed: Array = []
+
+
+#Money that the player has
+var currency: int = 0
+signal currency_changed(new_amount: int)
+func _add_runes(value: int):
+		currency += value
+		currency_changed.emit(currency)
+
+
+signal day_passed_button_pressed
+
+#Amount of customers allowed per day
+var week = 1
+var day = 1
+var customers_allowed_per_day = 1 + round(week*1.5)
+var total_customers_served = 0
+signal customer_amount_changed(new_amount: int)
+func _update_customer_amount(value: int):
+		customers_allowed_per_day -= value
+		customer_amount_changed.emit(customers_allowed_per_day)

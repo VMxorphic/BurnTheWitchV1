@@ -2,20 +2,91 @@
 
 [ext_resource type="Script" uid="uid://2uvkrwv3fgc8" path="res://Scripts/UIs/main_menu.gd" id="1_8ir0e"]
 [ext_resource type="Script" uid="uid://cxmfqnnfwwh3s" path="res://Scripts/UIs/audio_control.gd" id="2_cvtvv"]
+[ext_resource type="Texture2D" uid="uid://bq6vvfnvysbab" path="res://Assets/Animations/Main menu/frame_menu_animation_0000.png" id="2_tsddk"]
 [ext_resource type="Script" path="res://Scripts/UIs/sfx_control.gd" id="3_1tfvi"]
+[ext_resource type="Texture2D" uid="uid://by64hjcy05wsj" path="res://Assets/Animations/Main menu/frame_menu_animation_0001.png" id="3_imhvf"]
 [ext_resource type="Script" uid="uid://fanaksp2xytd" path="res://Scripts/UIs/full_screen_control.gd" id="3_oc7kv"]
+[ext_resource type="Texture2D" uid="uid://ccbqve2eqkjvk" path="res://Assets/Animations/Main menu/frame_menu_animation_0002.png" id="4_nd260"]
+[ext_resource type="Texture2D" uid="uid://d65obkvnkaya" path="res://Assets/Animations/Main menu/frame_menu_animation_0003.png" id="5_187k3"]
+[ext_resource type="Texture2D" uid="uid://jyqf8eai80cq" path="res://Assets/Animations/Main menu/frame_menu_animation_0004.png" id="6_gd471"]
+[ext_resource type="Texture2D" uid="uid://c6ft4lswx0xny" path="res://Assets/Animations/Main menu/frame_menu_animation_0005.png" id="7_443rq"]
+[ext_resource type="Texture2D" uid="uid://craom7p1rrher" path="res://Assets/Animations/Main menu/frame_menu_animation_0006.png" id="8_fddey"]
+[ext_resource type="Texture2D" uid="uid://buufg3f2t1fgq" path="res://Assets/Animations/Main menu/frame_menu_animation_0007.png" id="9_lcp2u"]
+[ext_resource type="Texture2D" uid="uid://c7mr1e6s35jhp" path="res://Assets/Animations/Main menu/frame_menu_animation_0008.png" id="10_bjj6k"]
+[ext_resource type="Texture2D" uid="uid://c21m5iut1g6xo" path="res://Assets/Animations/Main menu/frame_menu_animation_0009.png" id="11_wv3qc"]
+[ext_resource type="Texture2D" uid="uid://b0c5pw85u8bor" path="res://Assets/Animations/Main menu/frame_menu_animation_0010.png" id="12_8mmpu"]
+[ext_resource type="Texture2D" uid="uid://c20x1eica3t2d" path="res://Assets/Animations/Main menu/frame_menu_animation_0011.png" id="13_vilyy"]
+[ext_resource type="Texture2D" uid="uid://7molkdd35x6q" path="res://Assets/Animations/Main menu/frame_menu_animation_0012.png" id="14_tnvgk"]
+[ext_resource type="Texture2D" uid="uid://bjl17gxpy46tc" path="res://Assets/Animations/Main menu/frame_menu_animation_0013.png" id="15_j7s48"]
+[ext_resource type="Texture2D" uid="uid://bh6m8ha85b8hn" path="res://Assets/Animations/Main menu/frame_menu_animation_0014.png" id="16_oomnj"]
+[ext_resource type="Texture2D" uid="uid://ctnqpwkgn3v28" path="res://Assets/Animations/Main menu/frame_menu_animation_0015.png" id="17_7om78"]
+[ext_resource type="Texture2D" uid="uid://bm8ih17ykgkuq" path="res://Assets/Animations/Main menu/frame_menu_animation_0016.png" id="18_hmcxm"]
+[ext_resource type="Texture2D" uid="uid://dcmo5ctx2vhn4" path="res://Assets/Animations/Main menu/frame_menu_animation_0017.png" id="19_jblsy"]
+[ext_resource type="FontFile" uid="uid://derogjq5gh4ag" path="res://addons/dialogic/Example Assets/Fonts/SpecialElite-Regular.ttf" id="20_tsddk"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lmwxa"]
-bg_color = Color(0.82477474, 0.57009923, 0.71488965, 1)
+[sub_resource type="SpriteFrames" id="SpriteFrames_0s018"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_tsddk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_imhvf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_nd260")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_187k3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_gd471")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_443rq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_fddey")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_lcp2u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_bjj6k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_wv3qc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_8mmpu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_vilyy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_tnvgk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_j7s48")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_oomnj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_7om78")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_hmcxm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_jblsy")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 7.0
+}]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jx3br"]
-bg_color = Color(0.999649, 0.993962, 0.995747, 1)
-corner_radius_top_left = 16
-corner_radius_top_right = 16
-corner_radius_bottom_right = 16
-corner_radius_bottom_left = 16
-shadow_size = 5
-shadow_offset = Vector2(0, 3.41)
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nd260"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_43yvv"]
 bg_color = Color(0.479783, 0.0465205, 0.275852, 1)
@@ -27,7 +98,7 @@ shadow_size = 5
 shadow_offset = Vector2(0, 3.41)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ftdnr"]
-bg_color = Color(0.859166, 0.1821, 0.521592, 1)
+bg_color = Color(0.58445454, 0.26604953, 0.308749, 1)
 corner_radius_top_left = 16
 corner_radius_top_right = 16
 corner_radius_bottom_right = 16
@@ -36,6 +107,17 @@ shadow_size = 5
 shadow_offset = Vector2(0, 3.41)
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jx3br"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_imhvf"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jx3br"]
+bg_color = Color(0.999649, 0.993962, 0.995747, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 5
+shadow_offset = Vector2(0, 3.41)
 
 [sub_resource type="StyleBoxLine" id="StyleBoxLine_ftdnr"]
 color = Color(0.830335, 0.830335, 0.830335, 1)
@@ -61,14 +143,12 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_8ir0e")
 
-[node name="Backround" type="Panel" parent="." unique_id=1435047577]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_lmwxa")
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1061721283]
+position = Vector2(576, 324)
+sprite_frames = SubResource("SpriteFrames_0s018")
+autoplay = "default"
+frame = 2
+frame_progress = 0.03991766
 
 [node name="Main Buttons" type="VBoxContainer" parent="." unique_id=326802996]
 layout_mode = 1
@@ -77,23 +157,25 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -231.0
-offset_top = -84.0
-offset_right = 231.0
-offset_bottom = 84.0
+offset_left = -368.0
+offset_top = 29.0
+offset_right = 94.0
+offset_bottom = 197.0
 grow_horizontal = 2
 grow_vertical = 2
+scale = Vector2(0.8842097, 0.8842097)
 theme_override_constants/separation = 8
 
 [node name="StartGame" type="Button" parent="Main Buttons" unique_id=11084652]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_colors/font_color = Color(0.329634, 0.082265, 0.0797426, 1)
+theme_override_colors/font_color = Color(1.9448843, 0.24416961, 0.28405267, 1)
 theme_override_colors/font_focus_color = Color(0.329412, 0.0823529, 0.0784314, 1)
 theme_override_colors/font_pressed_color = Color(0.329412, 0.0823529, 0.0784314, 1)
 theme_override_colors/font_hover_color = Color(0.329412, 0.0823529, 0.0784314, 1)
+theme_override_fonts/font = ExtResource("20_tsddk")
 theme_override_font_sizes/font_size = 30
-theme_override_styles/normal = SubResource("StyleBoxFlat_jx3br")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_nd260")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_43yvv")
 theme_override_styles/hover = SubResource("StyleBoxFlat_ftdnr")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_jx3br")
@@ -102,12 +184,13 @@ text = "Start Game"
 [node name="Settings" type="Button" parent="Main Buttons" unique_id=190612333]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_colors/font_color = Color(0.329634, 0.082265, 0.0797426, 1)
+theme_override_colors/font_color = Color(1.9448843, 0.24416961, 0.28405267, 1)
 theme_override_colors/font_focus_color = Color(0.329412, 0.0823529, 0.0784314, 1)
 theme_override_colors/font_pressed_color = Color(0.329412, 0.0823529, 0.0784314, 1)
 theme_override_colors/font_hover_color = Color(0.329412, 0.0823529, 0.0784314, 1)
+theme_override_fonts/font = ExtResource("20_tsddk")
 theme_override_font_sizes/font_size = 30
-theme_override_styles/normal = SubResource("StyleBoxFlat_jx3br")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_nd260")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_43yvv")
 theme_override_styles/hover = SubResource("StyleBoxFlat_ftdnr")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_jx3br")
@@ -117,34 +200,17 @@ text = "Settings
 [node name="Quit" type="Button" parent="Main Buttons" unique_id=1663366096]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_colors/font_color = Color(0.329634, 0.082265, 0.0797426, 1)
+theme_override_colors/font_color = Color(1.9448843, 0.24416961, 0.28405267, 1)
 theme_override_colors/font_focus_color = Color(0.329412, 0.0823529, 0.0784314, 1)
 theme_override_colors/font_pressed_color = Color(0.329412, 0.0823529, 0.0784314, 1)
 theme_override_colors/font_hover_color = Color(0.329412, 0.0823529, 0.0784314, 1)
+theme_override_fonts/font = ExtResource("20_tsddk")
 theme_override_font_sizes/font_size = 30
-theme_override_styles/normal = SubResource("StyleBoxFlat_jx3br")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_imhvf")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_43yvv")
 theme_override_styles/hover = SubResource("StyleBoxFlat_ftdnr")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_jx3br")
 text = "Quit"
-
-[node name="Label" type="Label" parent="." unique_id=803903097]
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -212.0
-offset_top = -249.0
-offset_right = 215.0
-offset_bottom = -27.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/font_size = 50
-text = "Game title TBD"
-horizontal_alignment = 1
-vertical_alignment = 1
 
 [node name="Settings" type="Panel" parent="." unique_id=1320969655]
 visible = false

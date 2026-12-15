@@ -3,7 +3,7 @@ extends Node2D
 var save_path = 'user://variable.save'
 
 var variable1= 0
-var variable2= 0
+var variable2= Global.currency
 #var variable3 = 0
  
 #var text1
@@ -11,7 +11,7 @@ var variable2= 0
 #var text3
  
 func _ready():
-	print(" saving system ready!")
+	#print(" saving system ready!")
 	DayNightCycleManager.time_tick.connect(on_time_tick)
 
 	#text1 =$variable1/text1
@@ -57,7 +57,7 @@ func _process(delta: float):
 func save():
 	var file = FileAccess.open(save_path, FileAccess.WRITE)
 	file.store_var(variable1)
-	file.store_var(variable2)
+	file.store_var(Global.currency)
 	#file.store_var(variable3)
 	
 func load_data():
@@ -65,10 +65,10 @@ func load_data():
 		var file = FileAccess.open(save_path, FileAccess.READ)
 		variable1 = file.get_var()
 		variable2 = file.get_var()
-		print("day passed is ",variable1)
-		print("time is ",variable2)
+		#print("day passed is ",variable1)
+		#print("They have ",variable2, " Runes")
 		
 	else:
-		print("No Data Saved...")
+		#print("No Data Saved...")
 		variable1 = 0
 		variable2 = 0
